@@ -1,0 +1,23 @@
+{
+  "name": "3d-print-flow-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript 3D printing math: OrcaSlicer/PrusaSlicer capsule volumetric flow, Klipper rotation_distance, Marlin E-steps & magic Z layer heights",
+  "type": "module",
+  "main": "./src/flow-math.ts",
+  "license": "MIT",
+  "homepage": "https://almighty.you/3d-printer-calibration-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/3d-print-flow-math.git"
+  },
+  "keywords": [
+    "3d-printing",
+    "klipper",
+    "orcaslicer",
+    "prusaslicer",
+    "bambu-lab",
+    "marlin",
+    "volumetric-flow",
+    "esteps"
+  ]
+}
